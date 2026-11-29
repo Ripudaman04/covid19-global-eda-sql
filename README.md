@@ -207,4 +207,4 @@ Through this project, I strengthened my practical understanding of:
 
 **Ripudaman**
 
-Aspiring Data Analyst | SQL | Excel | Power BI
+Aspiring Data Analyst | SQL | Excel 
