@@ -6,7 +6,7 @@ This project presents a comprehensive exploratory data analysis (EDA) of the glo
 
 The analysis uses COVID-19 cases, deaths, population, testing, and vaccination data to uncover meaningful patterns and trends across countries and regions, with a focused analysis of India.
 
-The project consists of **21 targeted analytical questions**, designed to demonstrate practical SQL skills while transforming raw public-health data into meaningful insights.
+The project consists of **20 targeted analytical questions**, designed to demonstrate practical SQL skills while transforming raw public-health data into meaningful insights.
 
 The analysis can also serve as a foundation for further data visualization and reporting using tools such as **Power BI** or **Tableau**.
 
@@ -44,7 +44,7 @@ The analysis can also serve as a foundation for further data visualization and r
 
 ## 🔍 Analytical Areas Covered
 
-The 21 analytical questions are organized into four major areas:
+The 20 analytical questions are organized into four major areas:
 
 ### 1. Foundational Global & Regional Metrics
 
